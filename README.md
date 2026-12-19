@@ -1,5 +1,7 @@
 # Logistics Shipment-Exception & SCOR AI Copilot
 
+[![CI](https://github.com/nazaa-arch/logistics-shipment-scor-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/logistics-shipment-scor-copilot/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 **`logistics-shipment-scor-copilot`** is a FastAPI + Next.js supply-chain control tower starter combining Portcast-style shipment anomaly and financial risk detection with **SCOR (Supply Chain Operations Reference)** KPI analytics and actionable AI remediation playbooks.
 
 Its core Python engine (`scor_copilot`) runs on the **Python Standard Library only**—requiring zero `pip install` steps to run the anomaly detector, NLP tracking-note classifier, SCOR KPI calculator, CLI, HTTP API server, and full `unittest` suite—while providing an optional FastAPI adapter and a Next.js + TypeScript dashboard UI.

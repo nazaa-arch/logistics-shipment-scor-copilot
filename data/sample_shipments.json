@@ -1,0 +1,67 @@
+{
+  "shipments": [
+    {
+      "shipment_id": "SHP-2026-101",
+      "lane": "CNSHA -> USLAX",
+      "origin_port": "CNSHA",
+      "destination_port": "USLAX",
+      "carrier": "COSCO",
+      "mode": "ocean",
+      "planned_etd": "2026-12-01T08:00:00Z",
+      "planned_eta": "2026-12-15T12:00:00Z",
+      "predicted_eta": "2026-12-18T18:00:00Z",
+      "cargo_value_usd": 185000.0,
+      "freight_cost_usd": 6400.0,
+      "daily_demurrage_rate_usd": 320.0,
+      "free_time_hours": 72.0,
+      "current_dwell_hours": 118.0,
+      "docs_complete": true,
+      "tracking_notes": [
+        "Vessel waiting at anchorage due to severe terminal congestion and crane backlog.",
+        "Last free day approaching; gate-out pickup delayed."
+      ]
+    },
+    {
+      "shipment_id": "SHP-2026-102",
+      "lane": "IDJKT -> NLRTM",
+      "origin_port": "IDJKT",
+      "destination_port": "NLRTM",
+      "carrier": "MAERSK",
+      "mode": "ocean",
+      "planned_etd": "2026-11-28T06:00:00Z",
+      "planned_eta": "2026-12-17T10:00:00Z",
+      "predicted_eta": "2026-12-21T16:00:00Z",
+      "cargo_value_usd": 240000.0,
+      "freight_cost_usd": 7800.0,
+      "daily_demurrage_rate_usd": 290.0,
+      "free_time_hours": 72.0,
+      "current_dwell_hours": 84.0,
+      "transshipment_missed": true,
+      "docs_complete": false,
+      "tracking_notes": [
+        "Customs hold triggered at transshipment hub: red channel X-ray inspection and HS code mismatch.",
+        "Missed feeder connection; B/L amendment pending telex release."
+      ]
+    },
+    {
+      "shipment_id": "SHP-2026-104",
+      "lane": "DEHAM -> USNYC",
+      "origin_port": "DEHAM",
+      "destination_port": "USNYC",
+      "carrier": "HAPAG-LLOYD",
+      "mode": "ocean",
+      "planned_etd": "2026-12-05T12:00:00Z",
+      "planned_eta": "2026-12-16T12:00:00Z",
+      "predicted_eta": "2026-12-16T14:00:00Z",
+      "cargo_value_usd": 95000.0,
+      "freight_cost_usd": 4100.0,
+      "daily_demurrage_rate_usd": 250.0,
+      "free_time_hours": 72.0,
+      "current_dwell_hours": 24.0,
+      "docs_complete": true,
+      "tracking_notes": [
+        "Customs cleared; gate in complete, in transit normal with no exceptions."
+      ]
+    }
+  ]
+}

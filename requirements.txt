@@ -1,0 +1,4 @@
+# Core Python engine & CLI require Python standard library only (zero pip installs).
+# Optional FastAPI runtime dependencies:
+fastapi>=0.115.0
+uvicorn>=0.32.0

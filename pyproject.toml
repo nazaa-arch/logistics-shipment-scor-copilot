@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "logistics-shipment-scor-copilot"
-version = "0.1.0"
+version = "1.0.0"
 description = "FastAPI + Next.js shipment-exception detector combining SCOR supply-chain KPIs with actionable AI remediation recommendations."
 readme = "README.md"
 license = { text = "MIT" }
